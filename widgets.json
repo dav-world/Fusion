@@ -1,0 +1,771 @@
+{
+  "exportType" : "fusionWidgets",
+  "exportVersion" : 1,
+  "requiredAddons" : [
+    "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json"
+  ],
+  "widgets" : [
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "tmdbDiscover",
+        "payload" : {
+          "sortBy" : "popularity.desc",
+          "type" : "movie"
+        }
+      },
+      "id" : "discover.popular",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : true,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "sort" : "popularity.desc",
+      "title" : "Popular Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "tmdbDiscover",
+        "payload" : {
+          "sortBy" : "popularity.desc",
+          "type" : "tv"
+        }
+      },
+      "id" : "discover.F51CA4A2-E8CA-4EFB-AEB3-B67BDCD12D65",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "sort" : "popularity.desc",
+      "title" : "Popular Series",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "tmdbDiscover",
+        "payload" : {
+          "sortBy" : "trending.day",
+          "type" : "movie"
+        }
+      },
+      "id" : "discover.122AEAC5-8DE0-46B6-AAFD-3603362BC88F",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "sort" : "trending.day",
+      "title" : "Trending Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "tmdbDiscover",
+        "payload" : {
+          "sortBy" : "trending.day",
+          "type" : "tv"
+        }
+      },
+      "id" : "discover.A6C68B9C-B11B-4AA4-AB2B-EEFF2953B70D",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "sort" : "trending.day",
+      "title" : "Trending Series",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "Latest Releases",
+          "listSlug" : "latest-releases",
+          "traktId" : 3837211,
+          "username" : "giladg"
+        }
+      },
+      "id" : "trakt.3BE829AF-E1D0-4A5A-9251-80A0224EE854",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Latest Releases",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "Latest TV Shows",
+          "listSlug" : "latest-tv-shows",
+          "traktId" : 20370350,
+          "username" : "garycrawfordgc"
+        }
+      },
+      "id" : "trakt.EECA2C15-0215-4879-BB0B-61AF082C513B",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Latest TV Shows",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "traktRecommendations",
+        "payload" : {
+          "ignoreWatchlisted" : true,
+          "limit" : 20,
+          "type" : "movies"
+        }
+      },
+      "id" : "trakt.rec.50D389D9-D0A5-4A9D-9CF8-6C74057DFB82",
+      "limit" : 20,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Recommended Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "traktRecommendations",
+        "payload" : {
+          "ignoreWatchlisted" : true,
+          "limit" : 20,
+          "type" : "shows"
+        }
+      },
+      "id" : "trakt.rec.2B808DFA-D6C5-4051-981C-F4B5AFC4B1D9",
+      "limit" : 20,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Recommended Shows",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "Airing This Week",
+          "listSlug" : "__calendar_my_shows__",
+          "traktId" : -100,
+          "username" : "__calendar__"
+        }
+      },
+      "id" : "trakt.65F3A0F2-883F-429E-BA50-B4ECD009553D",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Airing This Week",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "Watchlist",
+          "listSlug" : "__watchlist_all__",
+          "traktId" : -10,
+          "username" : "__me__"
+        }
+      },
+      "id" : "trakt.7074FC2E-F739-4B85-8E5C-F29FDC2BD51B",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Watchlist",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "Movie Recommendations [couchmoney.tv]",
+          "listSlug" : "movie-recommendations-couchmoney-tv",
+          "traktId" : 31751095,
+          "username" : "davworld"
+        }
+      },
+      "id" : "trakt.B8D86879-8D88-45B0-A492-7A171A189AC4",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Movie Recommendations [couchmoney.tv]",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 3600,
+      "dataSource" : {
+        "kind" : "traktList",
+        "payload" : {
+          "listName" : "TV Recommendations [couchmoney.tv]",
+          "listSlug" : "tv-recommendations-couchmoney-tv",
+          "traktId" : 31751096,
+          "username" : "davworld"
+        }
+      },
+      "id" : "trakt.96D97A80-7D8B-4139-9CC9-9C54DC2CD8A5",
+      "limit" : 50,
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "TV Recommendations [couchmoney.tv]",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "tv::b78e3b0.all",
+          "type" : "series"
+        }
+      },
+      "id" : "catalog.63A195C3-3866-4113-A75B-68496F0F350A",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "USA TV Tv",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-movies-for-you",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.72A95A7F-6DBB-4B27-8A04-B24ADDA77123",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Movies For You Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-your-comfort-zone",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.106B24F3-4BF0-471B-8D13-4DBBA74069A0",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Your Comfort Zone Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-expand-your-horizons",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.7FAB630C-DBB7-4FC7-8534-FF6FB52E960C",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Expand Your Horizons Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-you-missed-these",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.89D74345-9FC2-4810-939D-BC9E71F6787A",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "You Missed These Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-critics-love-youll-love",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.7EFB1F1D-0E4D-4F0F-878C-D2896F2F4911",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Critics Love, You'll Love Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-international-picks",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.585FCC57-6DBA-4685-987C-AF61C53504B9",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "International Picks Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-your-guilty-pleasures-extended",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.CCFB40A0-F761-43C2-A38B-CFADA792A17D",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Your Guilty Pleasures Extended Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-starring-your-favorite-actors",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.CF135057-0494-4695-9C7B-621D7B923098",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Starring Your Favorite Actors Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-visually-stunning-for-you",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.E3FEC5C2-2502-4871-A8F4-7028CA6D999F",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Visually Stunning For You Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-documentaries-youll-like",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.7B781C13-7971-4B33-8F47-A0198F15AE51",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Documentaries You’ll Like Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-your-top-genre",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.FDCB98DF-8638-46D2-B202-02F6657D65A3",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Your Top Genre Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-your-third-genre",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.B45155E3-C0B3-49C4-B389-3C5A2E6CB49E",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Your Third Genre Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "movie::453e3b0.davworld__aiopicks-movie-independent-films",
+          "type" : "movie"
+        }
+      },
+      "id" : "catalog.2758CA5E-0DDC-46E4-9DB3-040C0FFE79D8",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Independent Films That Mirror Your Taste Movies",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "series::453e3b0.davworld__aiopicks-series-series-for-you",
+          "type" : "series"
+        }
+      },
+      "id" : "catalog.84F433A0-C77A-4557-BEC0-647689C4674A",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Series For You Series",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "series::453e3b0.davworld__aiopicks-series-your-next-obsession",
+          "type" : "series"
+        }
+      },
+      "id" : "catalog.156B34EF-D7BE-472E-B89B-168B4E87B610",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Your Next Obsession Series",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "series::453e3b0.davworld__aiopicks-series-background-watching",
+          "type" : "series"
+        }
+      },
+      "id" : "catalog.3BCE40C0-8611-46A0-95F7-16C732AA8F67",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Background Watching Series",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "series::453e3b0.davworld__aiopicks-series-same-universe-different-story",
+          "type" : "series"
+        }
+      },
+      "id" : "catalog.2CAA47BD-B227-4472-89FF-5F8A7D2B1B41",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Same Universe, Different Story Series",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "series::453e3b0.davworld__aiopicks-series-animation-worth-your-time",
+          "type" : "series"
+        }
+      },
+      "id" : "catalog.0A162140-F19C-4C3E-8C63-00CD3406D4A1",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Animation Worth Your Time Series",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "series::453e3b0.davworld__aiopicks-series-anime-for-you",
+          "type" : "series"
+        }
+      },
+      "id" : "catalog.4581D48D-6F66-48E7-8B6C-DA22FD1EFCA8",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Anime For You Series",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "series::453e3b0.davworld__aiopicks-series-your-second-genre",
+          "type" : "series"
+        }
+      },
+      "id" : "catalog.77C569A3-8954-40FA-8470-B1EB00F194E8",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Your Second Genre Series",
+      "type" : "row.classic"
+    },
+    {
+      "cacheTTL" : 1800,
+      "dataSource" : {
+        "kind" : "addonCatalog",
+        "payload" : {
+          "addonId" : "https:\/\/aiostreamsfortheweak.nhyira.dev\/stremio\/58bca5a0-5cb9-4402-9ead-15c950e4f65e\/eyJpdiI6IjBHZ1MwUW5oK1hiblc2RU1LRTdQZHc9PSIsImVuY3J5cHRlZCI6ImRFdmxCOUFaSjErUHpBd3ZEbzNqb1hTV20wTmJBZ0xremZRWG1SalhLOTg9IiwidHlwZSI6ImFpb0VuY3J5cHQifQ\/manifest.json",
+          "catalogId" : "series::453e3b0.davworld__aiopicks-series-franchises-you-started",
+          "type" : "series"
+        }
+      },
+      "id" : "catalog.E8562017-92FF-4BCB-85DE-0CE740F09CF2",
+      "presentation" : {
+        "aspectRatio" : "poster",
+        "badges" : {
+          "providers" : false,
+          "ratings" : true
+        },
+        "cardStyle" : "medium"
+      },
+      "title" : "Franchises You Started Series",
+      "type" : "row.classic"
+    }
+  ]
+}
